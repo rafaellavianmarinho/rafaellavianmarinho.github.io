@@ -59,17 +59,21 @@ article h3{margin-bottom:10px}
 .role{margin-top:12px;font-weight:700}
 .case{display:block;text-decoration:none}.case img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;margin-bottom:20px}.case:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .ver{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--ve);text-underline-offset:5px}
+.filtro{display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:clamp(28px,4vw,48px)}.filtro[hidden],article[hidden]{display:none}
+.filtro button{min-height:44px;padding:0;border:0;background:none;color:var(--ve);font:500 clamp(19px,2vw,24px)/1.2 Jost,sans-serif;cursor:pointer;text-underline-offset:8px}
+.filtro button:hover{text-decoration:underline}.filtro [aria-pressed=true]{color:var(--pr);text-decoration:underline;text-decoration-thickness:3px}
 @media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <main>
 <section class="proj"><div class="in">
+<div class="filtro" role="group" aria-label="Filtrar projetos por tipo de trabalho" hidden><button type="button" data-f="" aria-pressed="true">todos</button><button type="button" data-f="marcas" aria-pressed="false">marcas</button><button type="button" data-f="conteudo" aria-pressed="false">conteúdo</button><button type="button" data-f="eventos" aria-pressed="false">eventos e palestras</button></div>
 <div class="grid">
-<article id="casalina"><a class="case" href="casalina.html"><img src="img/casalina/caco-amarelo.jpg" width="1600" height="900" alt="Logo CasaLina em um caco amarelo sobre fundo vermelho"><h3>CasaLina</h3></a><p>Uma imobiliária que não quer ter cara de imobiliária. Criei o nome, o posicionamento, a voz e o conteúdo da marca.</p><p class="role">Naming e criação de marca</p><a class="ver" href="casalina.html">ver o case</a></article>
-<article id="atrio"><a class="case" href="atrio.html"><img src="img/atrio/capa.jpg" width="1600" height="760" alt="Logo da Átrio no centro de um círculo de traços, em cobre"><h3>Átrio</h3></a><p>Um respiro no meio da cidade. Marca criada do zero, do posicionamento à voz.</p><p class="role">Criação de marca</p><a class="ver" href="atrio.html">ver o case</a></article>
-<article id="levav"><a class="case" href="levav.html"><img src="img/levav/capa.jpg" width="1600" height="760" alt="Logo da Levav em branco sobre fundo verde, com letras do logo ampliadas nas bordas"><h3>Levav</h3></a><p>O rebranding de uma imobiliária apaixonada por prédios antigos. Um manifesto deu o tom, e a marca passou a pulsar junto.</p><p class="role">Rebranding, manifesto e conteúdo</p><a class="ver" href="levav.html">ver o case</a></article>
-<article id="open-house"><a class="case" href="ruy-ohtake.html"><img src="img/ohtake/exposicao.jpg" width="1276" height="716" alt="Sala da casa de Ruy Ohtake com o painel da exposição e uma poltrona roxa"><h3>Uma casa de Ruy Ohtake vira galeria de arte</h3></a><p>Conceito do open house da Casa Fox na Residência Zuleika Halpern, em parceria com a PilarHomes. Em vez de só abrir as portas, a casa foi apresentada como uma galeria.</p><p class="role">Conceito do evento</p><a class="ver" href="ruy-ohtake.html">ver o case</a></article>
-<article id="palestra"><a class="case" href="palestra.html"><img src="img/palestra/turma.jpg" width="1023" height="575" alt="Rafaella e Jade apresentam a palestra para uma sala cheia de corretores"><h3>A Ciência do Comportamento do Consumidor no Mercado de Luxo</h3></a><p>Palestra para corretores, criada com a Jade e hoje apresentada por mim. Foram mais de 10 edições, todas esgotadas em minutos. A segunda parte, um workshop, está em desenvolvimento.</p><p class="role">Conteúdo e apresentação</p><a class="ver" href="palestra.html">ver o case</a></article>
-<article id="pilar"><a class="case" href="pilar.html"><img src="img/pilar/diaria.jpg" width="1100" height="658" alt="Câmera em um tripé diante de uma mesa de pedra com livros, na primeira diária de gravação"><h3>Pilar</h3></a><p>O Instagram, o LinkedIn, o site e os eventos da rede. Conteúdo que transforma uma visita guiada em repertório, e uma vaga em cartaz.</p><p class="role">Branding, conteúdo e eventos</p><a class="ver" href="pilar.html">ver o case</a></article>
+<article id="casalina" data-c="marcas conteudo"><a class="case" href="casalina.html"><img src="img/casalina/caco-amarelo.jpg" width="1600" height="900" alt="Logo CasaLina em um caco amarelo sobre fundo vermelho"><h3>CasaLina</h3></a><p>Uma imobiliária que não quer ter cara de imobiliária. Criei o nome, o posicionamento, a voz e o conteúdo da marca.</p><p class="role">marcas · conteúdo</p><a class="ver" href="casalina.html">ver o case</a></article>
+<article id="atrio" data-c="marcas"><a class="case" href="atrio.html"><img src="img/atrio/capa.jpg" width="1600" height="760" alt="Logo da Átrio no centro de um círculo de traços, em cobre"><h3>Átrio</h3></a><p>Um respiro no meio da cidade. Marca criada do zero, do posicionamento à voz.</p><p class="role">marcas</p><a class="ver" href="atrio.html">ver o case</a></article>
+<article id="levav" data-c="marcas conteudo"><a class="case" href="levav.html"><img src="img/levav/capa.jpg" width="1600" height="760" alt="Logo da Levav em branco sobre fundo verde, com letras do logo ampliadas nas bordas"><h3>Levav</h3></a><p>O rebranding de uma imobiliária apaixonada por prédios antigos. Um manifesto deu o tom, e a marca passou a pulsar junto.</p><p class="role">marcas · conteúdo</p><a class="ver" href="levav.html">ver o case</a></article>
+<article id="open-house" data-c="eventos"><a class="case" href="ruy-ohtake.html"><img src="img/ohtake/exposicao.jpg" width="1276" height="716" alt="Sala da casa de Ruy Ohtake com o painel da exposição e uma poltrona roxa"><h3>Uma casa de Ruy Ohtake vira galeria de arte</h3></a><p>Conceito do open house da Casa Fox na Residência Zuleika Halpern, em parceria com a PilarHomes. Em vez de só abrir as portas, a casa foi apresentada como uma galeria.</p><p class="role">eventos e palestras</p><a class="ver" href="ruy-ohtake.html">ver o case</a></article>
+<article id="palestra" data-c="eventos"><a class="case" href="palestra.html"><img src="img/palestra/turma.jpg" width="1023" height="575" alt="Rafaella e Jade apresentam a palestra para uma sala cheia de corretores"><h3>A Ciência do Comportamento do Consumidor no Mercado de Luxo</h3></a><p>Palestra para corretores, criada com a Jade e hoje apresentada por mim. Foram mais de 10 edições, todas esgotadas em minutos. A segunda parte, um workshop, está em desenvolvimento.</p><p class="role">eventos e palestras</p><a class="ver" href="palestra.html">ver o case</a></article>
+<article id="pilar" data-c="conteudo eventos"><a class="case" href="pilar.html"><img src="img/pilar/diaria.jpg" width="1100" height="658" alt="Câmera em um tripé diante de uma mesa de pedra com livros, na primeira diária de gravação"><h3>Pilar</h3></a><p>O Instagram, o LinkedIn, o site e os eventos da rede. Conteúdo que transforma uma visita guiada em repertório, e uma vaga em cartaz.</p><p class="role">conteúdo · eventos e palestras</p><a class="ver" href="pilar.html">ver o case</a></article>
 </div></div></section>
 
 <style>
@@ -91,5 +95,17 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
 <footer><span>rafaella vian marinho</span><a href="index.html">voltar ao início</a></footer>
 </div></section>
 </main>
+<script>
+(function(){
+var f=document.querySelector('.filtro'),b=[].slice.call(f.children),a=[].slice.call(document.querySelectorAll('.grid article'));
+function ver(){
+ var h=location.hash.slice(1),c=b.some(function(x){return x.dataset.f===h})?h:'';
+ b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.f===c)});
+ a.forEach(function(x){x.hidden=!!c&&x.dataset.c.split(' ').indexOf(c)<0});
+}
+f.addEventListener('click',function(e){var x=e.target.closest('button');if(!x)return;history.replaceState(null,'',x.dataset.f?'#'+x.dataset.f:location.pathname+location.search);ver()});
+addEventListener('hashchange',ver);f.hidden=false;ver();
+})();
+</script>
 </body>
 </html>
