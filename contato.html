@@ -55,6 +55,9 @@ body{background:var(--pr)}.topo{background:var(--pr);color:var(--cr)}
 #canais b{font:400 clamp(28px,4vw,46px)/1.15 'Abril Fatface',Didot,serif}
 #canais i{font-style:normal;color:var(--ro);overflow-wrap:anywhere}
 #canais a:hover b{color:var(--ro)}
+#canais .mais{justify-content:flex-start;gap:0 24px;padding:0 0 10px;margin-top:-8px;max-width:none}
+#canais .mais>*{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--pa);font:500 17px/1.3 Jost,'Century Gothic',sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#canais .mais>*:hover{color:var(--cr)}
 .ct footer{margin-top:clamp(44px,6vw,80px)}footer{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
 footer a{min-height:44px;display:inline-flex;align-items:center}
 .ct{padding-top:clamp(28px,5vw,64px)}.ct h1{margin-bottom:18px}
@@ -81,11 +84,27 @@ const canais=[
  {nome:'linkedin',link:'https://www.linkedin.com/in/rafaellavian/',texto:'/in/rafaellavian'}
 ];
 const ul=document.getElementById('canais');
+// no computador, o clique abre o Gmail; no celular, o app de e-mail
+function email(li,el,c){
+ const mail=c.link,mais=document.createElement('p'),copia=document.createElement('button');
+ mais.className='mais';copia.type='button';copia.textContent='copiar endereço';copia.setAttribute('aria-live','polite');
+ copia.onclick=async()=>{
+  try{await navigator.clipboard.writeText(c.texto);copia.textContent='endereço copiado'}
+  catch(e){getSelection().selectAllChildren(el.querySelector('i'));copia.textContent='selecionado, agora é só copiar'}
+  setTimeout(()=>copia.textContent='copiar endereço',2500);
+ };
+ mais.append(copia);
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+  el.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(c.texto);el.target='_blank';el.rel='noopener';
+  const outro=document.createElement('a');outro.href=mail;outro.textContent='abrir em outro programa de e-mail';mais.append(outro);
+ }
+ li.append(mais);
+}
 for(const c of canais){
  const li=document.createElement('li'),el=document.createElement(c.link?'a':'span'),b=document.createElement('b'),s=document.createElement('i');
  if(c.link)el.href=c.link;
  b.textContent=c.nome;s.textContent=c.texto||'a preencher';
- el.append(b,s);li.append(el);ul.append(li);
+ el.append(b,s);li.append(el); if(c.nome==='e-mail')email(li,el,c);ul.append(li);
 }
 }
 </script>
