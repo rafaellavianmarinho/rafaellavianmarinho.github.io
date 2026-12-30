@@ -61,3 +61,10 @@ a:hover>.sublinha .tr,a:focus-visible>.sublinha .tr,.on>.sublinha .tr{stroke-das
 ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 .sublinha .tr{transition:none}
 }
+
+/* menu no celular: nome e convite em cima, páginas embaixo */
+@media(max-width:600px){
+nav[aria-label=Principal]{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:0 12px}
+nav[aria-label=Principal] .rvm{display:inline-flex;grid-area:1/1}
+nav[aria-label=Principal] a[href="contato.html"]{grid-area:1/2/auto/4;justify-self:end}
+}
