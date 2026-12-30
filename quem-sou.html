@@ -57,16 +57,39 @@ nav [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-
 dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:16px;padding:13px 0;border-top:2px solid var(--pr)}
 dt{font-weight:500}dd{margin:0}
 @media(min-width:860px){.me .cols{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.foto-tx{align-self:end}}
-.me{padding-top:clamp(28px,4vw,56px)}
+.me{padding-top:clamp(28px,4vw,56px)}.me.cvs{padding-top:clamp(56px,7vw,96px)}
 </style>
 <main>
 <section class="me"><div class="in">
 <div class="cols"><div><h1>quem sou</h1><div class="moldura"><img class="foto" src="img/rafaella.jpg" width="848" height="848" alt="Rafaella sorri, apoiada em um parapeito verde no centro da cidade, com luz de fim de tarde"><svg class="e1" viewBox="945 90 100 110" aria-hidden="true"><path d="M997.1 103.0L1010.3 193.4L948.8 130.3L1037.6 139.9L955.6 187.1L1000.5 99.7" fill="none" stroke="#e5ae52" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path></svg><svg class="e2" viewBox="1044 224 66 75" aria-hidden="true"><path d="M1071.1 233.3L1103.5 281.1L1051.2 262.1L1104.3 243.2L1070.6 292.5L1072.1 230.5" fill="none" stroke="#f8ebde" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path></svg><svg class="fl" viewBox="215 545 825 90" aria-hidden="true"><path d="M250 604C420 582 560 618 720 598S930 580 1000 588M962 558L1004 588L966 622M250 604L224 582M274 600L250 578M252 606L230 628M276 602L254 624" fill="none" stroke="#e5ae52" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div>
 <div class="foto-tx"><p class="big">Prazer, Rafa. Publicitária, sagitariana e orgulhosamente brasileira, baseada em São Paulo.</p>
 <p>Nasci em Curitiba, comecei pela Arquitetura e me encontrei na Publicidade. Desde 2021 trabalho com marcas, redação e redes sociais.</p>
-<p>Desde cedo busco referências em história, arquitetura e arte, e gosto de explicar o que existe numa obra além do óbvio. Faço o mesmo com marcas: procuro a história que já existe ali e ajudo ela a aparecer, com nome, voz e a cara de quem está por trás.</p></div></div>
+<p>Desde cedo busco referências na arte, no cinema, na arquitetura e na história, e gosto de explicar o que existe numa obra além do óbvio. Faço o mesmo com marcas: procuro a história que já existe ali e ajudo ela a aparecer, com nome, voz e a cara de quem está por trás.</p></div></div>
+</div></section>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="olho" viewBox="0 0 100 100"><path fill="#f8ebde" d="M0 0H100V100H0Z"></path><path fill="#261f12" d="M6 50Q46 10 90 40L90 44L6 55Z"></path><path fill="#474a20" d="M32 51A19 19 0 0 1 68 47Z"></path><path fill="#261f12" d="M13 61L97 50Q62 95 13 61Z"></path><path fill="#e5ae52" d="M39 58L75 53A19 19 0 0 1 39 58Z"></path></symbol><symbol id="lua" viewBox="0 0 100 100"><path fill="#261f12" d="M0 0H100V100H0Z"></path><path fill="#f8ebde" d="M62 9A42 42 0 1 0 84 74A36 36 0 1 1 62 9Z"></path><path fill="#e5ae52" d="M74 30L78 42L90 45L79 50L76 62L71 51L59 48L70 42Z"></path></symbol><symbol id="flecha" viewBox="0 0 100 100"><path fill="#e5ae52" d="M0 0H100V100H0Z"></path><path fill="#474a20" d="M21 85L73 33L62 25L91 9L77 39L68 38L27 91Z"></path><path fill="#261f12" d="M27 79L12 74L6 86L21 86ZM22 90L24 96L35 89L33 78Z"></path></symbol></svg>
+<style>
+.como{background:var(--ve);color:var(--cr);padding-block:clamp(56px,7vw,96px)}
+.como ol{list-style:none;margin:clamp(28px,3vw,40px) 0;padding:0;display:grid;gap:40px 48px}
+.como svg{width:88px;height:88px;margin-bottom:18px}
+.como h3{color:var(--ro)}.como b{display:block;margin:8px 0 4px}
+.como .fecho{font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:500;color:var(--pa);text-wrap:balance}
+@media(min-width:800px){.como ol{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.me.cvs>.in>.cv:first-child{margin-top:0}
+</style>
+<section class="como"><div class="in">
+<h2>como eu trabalho</h2>
+<ol>
+<li><svg aria-hidden="true"><use href="#olho"/></svg><h3>conhecer</h3><b>De onde você vem?</b><p>Converso, escuto e pesquiso: a história, as manias, o que incomoda e o que dá orgulho.</p></li>
+<li><svg aria-hidden="true"><use href="#lua"/></svg><h3>reconhecer</h3><b>O que só você tem?</b><p>Separo o que é seu do que é igual a todo mundo. Daqui saem o diferencial e o posicionamento.</p></li>
+<li><svg aria-hidden="true"><use href="#flecha"/></svg><h3>apresentar</h3><b>Como as pessoas vão te conhecer?</b><p>Dou forma a tudo isso: nome, tom de voz, direção visual e conteúdo.</p></li>
+</ol>
+<p class="fecho">Igual a conhecer uma pessoa: primeiro a conversa, depois a apresentação.</p>
+</div></section>
+
+<section class="me cvs"><div class="in">
 <div class="cols cv"><h2>experiência</h2><dl><div><dt>2024 até hoje</dt><dd><b>Pilar</b>Social media e branding: estratégia de marca, naming, conteúdo, eventos e gestão de clientes</dd></div>
-<div><dt>2023 a 2024</dt><dd><b>220MKT</b>Social media e redatora: copywriting, assessoria de imprensa, roteiro e edição de vídeos</dd></div>
+<div><dt>2023 a 2024</dt><dd><b>220MKT</b>Social media e redatora: redação publicitária, assessoria de imprensa, roteiro e edição de vídeos</dd></div>
 <div><dt>2021 a 2023</dt><dd><b>220MKT</b>Estágio em redação publicitária: posicionamento, campanhas e redes sociais</dd></div>
 <div><dt>2021</dt><dd><b>Protagnst e Intern Brazil</b>Estágios em marketing: identidade de marca, blog e redes sociais</dd></div></dl></div>
 <div class="cols cv"><h2>formação</h2><dl><div><dt>Desde 2026</dt><dd><b>MBA em Branding</b>FAAP, em andamento</dd></div>
